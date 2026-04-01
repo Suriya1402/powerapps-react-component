@@ -1,0 +1,69 @@
+{
+  "version": "1.0",
+  "appId": "4557e615-c406-4c40-8fce-d9c7dc2f8e60",
+  "appDisplayName": "COE Platform-V4",
+  "region": "prod",
+  "environmentId": "07da6342-8cc4-e81c-95fa-9ce24e7c2f46",
+  "description": "",
+  "buildPath": "./dist",
+  "buildEntryPoint": "index.html",
+  "localAppUrl": "http://localhost:3000",
+  "logoPath": "Default",
+  "connectionReferences": {
+    "f1da14ad-83cc-4ca6-b5e2-f08fd4df2468": {
+      "id": "/providers/Microsoft.PowerApps/apis/shared_microsoftcopilotstudio",
+      "displayName": "Microsoft Copilot Studio",
+      "dataSources": [
+        "microsoftcopilotstudio"
+      ],
+      "dataSets": {}
+    }
+  },
+  "databaseReferences": {
+    "default.cds": {
+      "dataSources": {
+        "modernprograms": {
+          "entitySetName": "cr578_modernprograms",
+          "logicalName": "cr578_modernprogram"
+        },
+        "modernpeople": {
+          "entitySetName": "cr578_modernpeoples",
+          "logicalName": "cr578_modernpeople"
+        },
+        "moderndivisions": {
+          "entitySetName": "cr578_moderndivisions",
+          "logicalName": "cr578_moderndivision"
+        },
+        "coe_events": {
+          "entitySetName": "cr978_coe_eventses",
+          "logicalName": "cr978_coe_events"
+        },
+        "coe_divisions": {
+          "entitySetName": "cr978_coe_divisions",
+          "logicalName": "cr978_coe_division"
+        },
+        "coe_departments": {
+          "entitySetName": "cr978_coe_departments",
+          "logicalName": "cr978_coe_department"
+        },
+        "coe_persons": {
+          "entitySetName": "cr978_coe_persons",
+          "logicalName": "cr978_coe_person"
+        },
+        "coe_programs": {
+          "entitySetName": "cr978_coe_programs",
+          "logicalName": "cr978_coe_program"
+        },
+        "coe_approles": {
+          "entitySetName": "cr978_coe_approles",
+          "logicalName": "cr978_coe_approle"
+        },
+        "coe_aiincidents": {
+          "entitySetName": "cr978_coe_aiincidents",
+          "logicalName": "cr978_coe_aiincident"
+        }
+      },
+      "environmentVariableName": ""
+    }
+  }
+}

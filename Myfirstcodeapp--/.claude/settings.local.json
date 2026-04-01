@@ -1,0 +1,37 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install:*)",
+      "Bash(npx tsc:*)",
+      "Bash(magick --version)",
+      "Bash(convert --version)",
+      "Bash(inkscape --version)",
+      "Bash(grep -l icons.svg E:/frontbase/coe-c3/Myfirstcodeapp--/dist/assets/*.js)",
+      "Bash(find \"C:\\\\Users\\\\kamalesh.karmegam\\\\Downloads\\\\frontbase \\(3\\)\\\\frontbase\\\\coe-c3\\\\Myfirstcodeapp--\" -type f -name \"*.json\")",
+      "Bash(ls -la \"C:\\\\Users\\\\kamalesh.karmegam\\\\Downloads\\\\frontbase \\(3\\)\\\\frontbase\\\\coe-c3\\\\Myfirstcodeapp--\")",
+      "Bash(find \"C:\\\\Users\\\\kamalesh.karmegam\\\\Downloads\\\\frontbase \\(3\\)\\\\frontbase\\\\coe-c3\\\\Myfirstcodeapp--\\\\src\" -type f \\\\\\( -name \"*.tsx\" -o -name \"*.ts\" -o -name \"*.jsx\" -o -name \"*.js\" \\\\\\))",
+      "Bash(find \"C:\\\\Users\\\\kamalesh.karmegam\\\\Downloads\\\\frontbase \\(3\\)\\\\frontbase\\\\coe-c3\\\\Myfirstcodeapp--\\\\src\" -type d)",
+      "Bash(find \"C:\\\\Users\\\\kamalesh.karmegam\\\\Downloads\\\\frontbase \\(3\\)\\\\frontbase\\\\coe-c3\\\\Myfirstcodeapp--\\\\src\\\\generated\" -type f -name \"*.ts\")",
+      "Bash(npx vite:*)",
+      "Bash(find \"C:\\\\Users\\\\kamalesh.karmegam\\\\Downloads\\\\frontbase \\(3\\)\\\\frontbase\\\\coe-c3\\\\Myfirstcodeapp--\\\\node_modules\\\\@pa-client\\\\power-code-sdk\" -name \"*.ts\" -o -name \"*.d.ts\")",
+      "Bash(find \"C:\\\\Users\\\\kamalesh.karmegam\\\\Downloads\\\\frontbase \\(3\\)\\\\frontbase\\\\coe-c3\\\\Myfirstcodeapp--\\\\node_modules\\\\@pa-client\\\\power-code-sdk\" -type f \\\\\\( -name \"*.ts\" -o -name \"*.d.ts\" \\\\\\))",
+      "Bash(xargs grep:*)",
+      "Bash(find \"C:\\\\Users\\\\kamalesh.karmegam\\\\Downloads\\\\frontbase \\(3\\)\\\\frontbase\\\\coe-c3\\\\Myfirstcodeapp--\\\\node_modules\\\\@pa-client\\\\power-code-sdk\" -type f -name \"*.ts\")",
+      "Bash(find \"C:\\\\Users\\\\kamalesh.karmegam\\\\Downloads\\\\frontbase \\(3\\)\\\\frontbase\\\\coe-c3\\\\Myfirstcodeapp--\" -type f -name \"*.ts\" -o -name \"*.tsx\")",
+      "Bash(find \"C:\\\\Users\\\\kamalesh.karmegam\\\\Downloads\\\\frontbase \\(3\\)\\\\frontbase\\\\coe-c3\\\\Myfirstcodeapp--\\\\node_modules\\\\@pa-client\\\\power-code-sdk\" -type f \\\\\\( -name \"README*\" -o -name \"*.md\" \\\\\\))",
+      "Bash(find:*)",
+      "Bash(ls:*)",
+      "Bash(cat \"C:\\\\Users\\\\kamalesh.karmegam\\\\Downloads\\\\frontbase \\(3\\)\\\\frontbase\\\\coe-c3\\\\Myfirstcodeapp--\\\\node_modules\\\\@pa-client\\\\power-code-sdk\\\\lib\\\\__tests__\\\\index.spec.d.ts\")",
+      "Bash(grep -r \"getCurrentUser\\\\|IUser\\\\|User\" 'C:\\\\Users\\\\kamalesh.karmegam\\\\Downloads\\\\frontbase \\(3\\)\\\\frontbase\\\\coe-c3\\\\Myfirstcodeapp--\\\\node_modules\\\\@pa-client' --include=*.d.ts)",
+      "Bash(cat:*)",
+      "Bash(grep -A5 \"getAll\" echo \"---\" cat 'C:\\\\Users\\\\kamalesh.karmegam\\\\Downloads\\\\frontbase \\(3\\)\\\\frontbase\\\\coe-c3\\\\Myfirstcodeapp--\\\\src\\\\generated\\\\services\\\\Cr978_coe_departmentsService.ts')",
+      "Bash(python3:*)",
+      "Bash(python -c \"print\\(''ok''\\)\")",
+      "Bash(node -e \"console.log\\(''node ok''\\)\")",
+      "Bash(node:*)",
+      "Bash(node -e \":*)",
+      "Bash(mv:*)",
+      "Bash(cd:*)"
+    ]
+  }
+}
